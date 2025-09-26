@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CHARUSAT Hostels</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+
+  <style>
+    body {
+      background-color: #f4f7fc;
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      color: #1e293b;
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #2f3fc8;
+      color: white;
+      padding: 20px 40px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      height: 50px;
+      padding-left: 10px;
+    }
+
+    header h2 {
+      margin: 0;
+      font-size: 24px;
+      color: white;
+      text-decoration: underline;
+    }
+
+    .logo-img {
+      height: 100%;
+      max-height: 100%;
+      width: auto;
+      margin: 0;
+      border-radius: 10%;
+      ;
+
+    }
+
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 8px 16px;
+      border-radius: 20px;
+      transition: background-color 0.3s;
+    }
+
+    .nav-links a:hover {
+      background-color: #ffffff;
+      color: #2f3fc8;
+    }
+
+
+    /* Main Title */
+    .main-title {
+      text-align: center;
+      color:#2f3fc8;
+      font-size: 2rem;
+      margin: 40px 0 20px;
+    }
+
+    /* Hostel Cards Section */
+    .hostel-cards {
+      max-width: 1100px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    .card-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 16px;
+      text-align: center;
+    }
+
+    .card-content a {
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: bold;
+      color:#2f3fc8;
+      transition: 0.3s;
+    }
+
+    .card-content a:hover {
+      color: #2f3fc8;
+    }
+
+    /* Footer */
+    .footer {
+      background-color: #2f3fc8;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    .footer a {
+      color: white;
+      text-decoration: underline;
+    }
+
+    /* Responsive Title */
+    @media (max-width: 600px) {
+      .main-title {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <img
+      src="https://d2lk14jtvqry1q.cloudfront.net/media/large_Charotar_University_of_Science_and_Technology_CHARUSAT_Anand_fdce544903_1202e15c5f.png"
+      class="logo-img" alt="CHARUSAT Logo" />
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="rules.html">Rules</a>
+      <a href="fees.html">Fees</a>
+      <a href="aboutus.html">About Us</a>
+     <a href="login.html" class="auth-link">Login</a>
+    </div>
+  </header>
+
+  <h2 class="main-title"><b>Explore 8 Hostels</b></h2>
+
+  <section class="hostel-cards">
+    <div class="card-container">
+      <!-- HOSTEL CARDS: Use proper image URLs or relative paths for your web project -->
+      <!-- Replace below image src with actual image paths in your project folder or hosted image URLs -->
+
+      <!-- Repeat this block for each hostel -->
+      <div class="card">
+        <a href="hostel1.html">
+          <img src="h1.jpg" alt="Hostel 1 Image" />
+        </a>
+        <div class="card-content">
+          <a href="hostel1.html">HOSTEL-1</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <a href="hostel2.html">
+          <img src="h2.jpg" alt="Hostel 2 Image" />
+        </a>
+        <div class="card-content">
+          <a href="hostel2.html">HOSTEL-2</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <a href="hostel3.html">
+          <img src="h2.jpg" alt="Hostel 3 Image" />
+        </a>
+        <div class="card-content">
+          <a href="hostel3.html">HOSTEL-3</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <a href="hostel4.html">
+          <img src="h4.jpg" alt="Hostel 4 Image" />
+        </a>
+        <div class="card-content">
+          <a href="hostel4.html">HOSTEL-4</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <a href="hostel5.html">
+          <img src="h2.jpg" alt="Hostel 5 Image" />
+        </a>
+        <div class="card-content">
+          <a href="hostel5.html">HOSTEL-5</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <a href="hostel6.html">
+          <img src="h2.jpg" alt="Hostel 6 Image" />
+        </a>
+        <div class="card-content">
+          <a href="hostel6.html">HOSTEL-6</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <a href="hostel7.html">
+          <img src="h7.jpg" alt="Hostel 7 Image" />
+        </a>
+        <div class="card-content">
+          <a href="hostel7.html">HOSTEL-7</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <a href="hostel8.html">
+          <img src="h1.jpg" alt="Hostel 8 Image" />
+        </a>
+        <div class="card-content">
+          <a href="hostel8.html">HOSTEL-8</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>Changa, Gujarat-388421, India</p>
+    <p>Email: <a href="mailto:hostel@charusat.edu.in">hostel@charusat.edu.in</a></p>
+    <p>Phone: +91 2697 265011</p>
+    <p>© 2025 CHARUSAT Girls Hostel. All rights reserved.</p>
+  </footer>
+  <script>
+document.addEventListener("DOMContentLoaded",()=>{
+
+  const headerAuthLink =document.querySelector(".auth-link");//Header Login/logout link
+
+  function updateHeaderAuth(){
+   if(!headerAuthLink) return;
+
+   if(sessionStorage.getItem("isLoggedIn")==="true"){
+    //Logged in->show Logout
+    headerAuthLink.textContent="Logout";
+    headerAuthLink.href="#";
+    headerAuthLink.onclick=(e)=>{
+  e.preventDefault();
+  sessionStorage.removeItem("isLoggedIn");
+  window.location.reload();//reload page to update header
+
+};
+        
+   }else{
+//loggedout ->show Login
+
+ headerAuthLink.textContent = "Login";
+      headerAuthLink.href = "login.html";
+      headerAuthLink.onclick = null; // reset click behavior
+      window.location.href = "index.html";
+
+
+   }
+
+  }
+  
+  // Run on page load
+  updateHeaderAuth();
+
+
+});
+
+
+
+
+
+
+
+  </script>
+</body>
+</html>

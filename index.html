@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    body {
+      /* background-image: url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1950&q=80'); */
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      background-color: #f0f4f8;
+      color: #1e293b;
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      justify-content: space-between;
+      height: 100%;
+      padding-bottom: 0;
+
+      /* padding-top: 120px; */
+    }
+
+    html,
+    body {
+      height: 100%;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+    }
+
+    main {
+      flex: 1;
+    }
+
+    /* ======================================================header section css========================================================== */
+    header {
+      display:flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #2f3fc8;
+      color: white;
+      padding: 20px 40px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      height: 50px;
+      padding-left: 10px;
+    }
+
+    header h2 {
+      margin: 0;
+      font-size: 24px;
+      color: white;
+      text-decoration: underline;
+    }
+
+    .logo-img {
+      height: 100%;
+      max-height: 100%;
+      width: auto;
+      margin: 0;
+      border-radius: 10%;
+      ;
+
+    }
+
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 8px 16px;
+      border-radius: 20px;
+      transition: background-color 0.3s;
+    }
+
+    .nav-links a:hover {
+      background-color:white;
+      color: #2f3fc8;
+    }
+
+
+    /* ======================================================intro section css========================================================== */
+
+
+
+    .container {
+      display: flex;
+      background: linear-gradient(to right, #ffffff, #f0f4f8);
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      max-width: 1100px;
+      width: 100%;
+      overflow: visible;
+      position: relative;
+      margin: 50px auto;
+      display: flex;
+      justify-content: center;
+      transition: transform 0.3s ease-in-out;
+
+      /* centers horizontally */
+      align-items: center;
+      /* centers vertically  */
+
+
+    }
+
+    .intro-text {
+      flex: 1;
+      padding: 20px;
+    }
+
+    .intro-text h1 {
+      color: #004080;
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+
+    .intro-text p {
+      font-size: 1.1em;
+    }
+
+    .image-section {
+      flex: 1;
+      padding: 20px;
+    }
+
+    .image-section img {
+      width: 100%;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    /*======================================================details section====================================== */
+    .hostel-cards {
+      max-width: 1100px;
+      /* width:100px; */
+      margin: auto;
+      padding: 40px 20px;
+      font-family: 'Segoe UI', sans-serif;
+      background: #f8f9fc;
+      text-align: center;
+      box-shadow: #1e293b;
+
+    }
+
+    .hostel-cards h2 {
+      font-size: 2rem;
+      margin-bottom: 30px;
+      color: #2c3e50;
+    }
+
+    .card-container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+      width: 100%;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 20px;
+      text-align: left;
+    }
+
+    .card-content h3 {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+      color: #34495e;
+    }
+
+    .card-content p,
+    .card-content ul {
+      font-size: 0.95rem;
+      color: #555;
+    }
+
+    .card-content ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .card-content ul li::before {
+      content: "✔️";
+      margin-right: 8px;
+      color: #1abc9c;
+    }
+
+    @media (max-width: 900px) {
+      .card-container {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .card-container {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* ===========================================facilities links============================================ */
+    .styled-links {
+      text-align: center;
+      padding: 50px 20px;
+      background-color: #fffefc;
+    }
+
+    .styled-links h2 {
+      font-size: 2em;
+      color: #2f3fc8;
+      margin-bottom: 20px;
+    }
+
+    .fancy-links {
+      display: flex;
+      flex-wrap: wrap;
+      flex-direction: row;
+      justify-content: center;
+      gap: 10px;
+       overflow: visible; 
+    }
+
+    .fancy-links a {
+      font-size: 1.1rem;
+      color: #2f3fc8;
+      position: relative;
+      text-decoration: none;
+      padding-bottom: 4px;
+      transition: color 0.3s ease;
+    }
+
+    .fancy-links a::after {
+      content: "";
+      position: absolute;
+      width: 100%;
+      height: 2px;
+      background: #2f3fc8;
+      left: 0;
+      bottom: 0;
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform 0.3s ease;
+    }
+
+    .fancy-links a:hover {
+      color: #1a268a;
+    }
+
+    .fancy-links a:hover::after {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+
+    /* ========================================================extra=============================================== */
+    .h44 {
+      color: #1a268a;
+      font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+      text-align: center;
+
+
+    }
+
+    /* ==============================================================footer========================================== */
+
+    .footer {
+      background-color: #2f3fc8;
+      color: white;
+      text-align: center;
+      padding: 0;
+      margin-top: 10px;
+      /* margin-bottom: 0; */
+    }
+
+    .footer:a {
+      color: white;
+    }
+  </style>
+</head>
+
+
+
+<body>
+  <header>
+    <!-- <h2>Charusat Hostel</h2> -->
+    <img
+      src="https://d2lk14jtvqry1q.cloudfront.net/media/large_Charotar_University_of_Science_and_Technology_CHARUSAT_Anand_fdce544903_1202e15c5f.png"
+      class="logo-img" alt="charusat logo">
+    <div class="nav-links">
+     <a href="index.html">Home</a>
+      <a href="rules.html">Rules</a>
+      <a href="fees.html">Fees</a>
+      <a href="aboutus.html">About Us</a>
+      <a href="login.html" class="auth-link">Login</a>
+    </div>
+  </header>
+  <main>
+
+    <div class="container">
+      <div class="intro-text">
+        <h1>Welcome to Charusat Girls Hostel</h1>
+        <p>
+          Charusat Girls Hostel provides a peaceful, secure, and nurturing living space for students at CHARUSAT.
+          Nestled in the heart of the campus, our hostel ensures both comfort and convenience, with well-maintained
+          facilities, supportive staff, and a warm, community-driven atmosphere. We strive to create a second home
+          where students can focus on academic success and personal growth.
+        </p>
+      </div>
+      <div class="image-section">
+        <img src="https://bht.allschoolscolleges.com/images/college_photo/31618836056.jpg" alt="Hostel View" />
+      </div>
+    </div>
+
+
+    <section class="hostel-cards">
+
+      <h2 style="color:#2f3fc8">CHARUSAT Girls Hostel Highlights</h2>
+      <br><br>
+      <div class="card-container">
+
+        <!-- Hostel Overview Card -->
+        <div class="card">
+          <img
+            src="https://www.hostelworld.com/blog/wp-content/uploads/2018/06/Hostel-room-types-Freehand-Los-Angeles.jpg"
+            alt="Hostel Building">
+          <div class="card-content">
+            <h3>🏠 Safe & Comfortable</h3>
+            <p>6 hostels on campus with AC & non-AC rooms accommodating 1800+ students.</p>
+            <ul>
+              <li>Peaceful Environment</li>
+              <li>Easy Access to Medical Aid</li>
+              <li>Nearby Cafeterias & Shops</li>
+              <li>Clean Surroundings</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Recreation Card -->
+        <div class="card">
+          <img src="https://prorecathlete.com/wp-content/uploads/2021/10/Recreation.jpg" alt="Recreation">
+          <div class="card-content">
+            <h3>🏐 Recreational Facilities</h3>
+            <ul>
+              <li>Gym, Badminton, Volleyball</li>
+              <li>Table Tennis, Chess, Carrom</li>
+              <li>TV & Reading Rooms</li>
+              <li>Evening Activities</li>
+              <li>Open Garden Spaces</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Security Card -->
+        <div class="card">
+          <img
+            src="https://cdn.ylcube.com/public/media/images/women-empowerment.2e16d0ba.fill-1600x900.format-webp.webp"
+            alt="Security">
+          <div class="card-content">
+            <h3>🛡️ Hygiene & Security</h3>
+            <ul>
+              <li>RO Water, Hot/Cold Supply</li>
+              <li>Wi-Fi & Computers</li>
+              <li>Housekeeping, Security</li>
+              <li>Visitor Entry Logs</li>
+              <li>Strict Timings & Rules</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Health Card -->
+        <div class="card">
+          <img
+            src="https://static.vecteezy.com/system/resources/thumbnails/048/776/455/small/be-healthy-advice-on-pink-sticky-note-near-stethoscope-and-tablets-photo.jpg"
+            alt="Health">
+          <div class="card-content">
+            <h3>💖 Health & Wellness</h3>
+            <ul>
+              <li>24x7 Medical Help</li>
+              <li>Emergency Support</li>
+              <li>Resident Rector & Warden</li>
+              <li>Emergency Transportation Facility</li>
+              <li>Sanitary Hygiene Support</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Food Card -->
+        <div class="card">
+          <img
+            src="https://content3.jdmagicbox.com/comp/raipur-chhattisgarh/u3/9999px771.x771.190725172838.a2u3/catalogue/jai-laxmi-hostel-and-food-service-raipur-chhattisgarh-ex3qdvyv2x.jpg"
+            alt="Food">
+          <div class="card-content">
+            <h3>🍽️ Nutritious Food</h3>
+            <ul>
+              <li>Healthy Mess Food</li>
+              <li>Served Fresh and Hot</li>
+              <li>Filtered Drinking Water</li>
+              <li>Weekly Menu Rotation</li>
+              <li>Hygienic Cooking Environment</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Celebration Card (Newly Added) -->
+        <div class="card">
+          <img src="https://www.theindia.co.in/blog/wp-content/uploads/2022/06/Monsoon-Festivals-In-India.jpg"
+            alt="Festival Celebration">
+          <div class="card-content">
+            <h3>🎉 Celebrations & Events</h3>
+            <p>Hostel students come together to celebrate various festivals and cultural days with joy and enthusiasm.
+            </p>
+            <ul>
+              <li>Navratri, Diwali, and Holi Celebrations</li>
+              <li>Traditional Decor and Lighting</li>
+              <li>Fun Games and Cultural Activities</li>
+
+          </div>
+        </div>
+      </div>
+    </section>
+    </div>
+
+
+    <section class="styled-links">
+      <h2>Explore More</h2>
+      <div class="fancy-links">
+        <a href="aboutus.html">📄About Us</a>
+        <a href="fees.html">🔍 Fees-Structure</a>
+        <a href="Mess.html">🍽️ Mess Info</a>
+        <a href="feedback.html">🏠Feedback</a>
+         <a href="Profile.php">🏠Profile</a>
+         <a href="registerData.php">📄RegisterData</a>
+    
+      </div>
+
+    </section>
+    <div class="h44">
+      <h4>If you want to know more about Hostels then please login</h4>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <p>Changa, Gujarat-388421 ,India</p>
+    <p>Email: <a style="color:white" href="mailto:hostel@charusat.edu.in">hostel@charusat.edu.in</a></p>
+    <p>Phone: +91 2697 265011</p>
+    <p>© 2025 CHARUSAT Girls Hostel. All rights reserved.</p>
+  </footer>
+
+  <script src="index.js"  defer></script>
+</body>
+
+</html>

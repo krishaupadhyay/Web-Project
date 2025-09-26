@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Charusat Girls Hostel</title>
+  <style>
+    body {
+      /* background-image: url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1950&q=80'); */
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      background-color:#f0f4f8;
+      color:  #1e293b; 
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+        padding-top: 120px;
+    }
+
+  header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color:#2f3fc8;
+  color: white;
+  padding: 20px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  height:50px;
+}
+
+header h2 {
+  margin: 0;
+  font-size: 24px;
+  color:white;
+  text-decoration: underline;
+}
+    .logo-img {
+height:100%;
+max-height: 100%;
+width:auto;
+    }
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  background-color:   #3b82f6;
+  transition: background-color 0.3s;
+}
+
+.nav-links a:hover {
+  background-color:  #60a5fa;
+}
+
+
+/* 
+  .taskbar {
+  background-color: #f0f4ff;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 10px 0;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  position:sticky;
+  top: 70px; /* Adjust based on your header height */
+  /* z-index: 999;
+} */
+
+.taskbar a {
+  text-decoration: none;
+  background-color: #ffffff;
+  color: #2f3fc8;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: bold;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.taskbar a:hover {
+  background-color: #2f3fc8;
+  color: white;
+  transform: scale(1.05);
+} */
+
+    h1,
+    h2,
+    h3 {
+      text-align: center;
+      color: #1c1c1c;
+      margin-top: 20px;
+      margin-bottom: 10px;
+      border-bottom: 1px solid #ccc;
+      padding-bottom: 5px;
+    }
+
+    .facility-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+      margin: 10px;
+    }
+
+
+    .facility-grid a {
+      background-color:#2f3fc8;
+      color: white;
+      padding: 10px 16px;
+      text-decoration: none;
+      border-radius: 20px;
+      transition: background-color 0.3s ease;
+    }
+
+    .facility-grid a:hover {
+      background-color: #ff9a8b;
+    }
+
+    .slider-title {
+      text-align: center;
+      font-size: 1.5rem;
+      margin: 50px 0 20px;
+      color: #444;
+    }
+
+    .slider-container {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      gap: 20px;
+      padding: 20px;
+      background-color:whitesmoke;
+      border-radius: 10px;
+    }
+
+    .slider-container::-webkit-scrollbar {
+      display: none;
+    }
+
+
+    .hostel-card {
+      min-width: 250px;
+      scroll-snap-align: start;
+      background-color: #f0f0f0;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      text-align: center;
+      transition: transform 0.3s;
+       scroll-snap-align: start;
+       color:#4B3F72;
+    }
+
+    .hostel-card:hover {
+      transform: scale(1.05);
+    }
+
+    .hostel-card img {
+      width: 100%;
+      height: 150px;
+      border-radius: 10%;
+      object-fit: cover;
+      display:grid;
+      box-shadow: #1c1c1c;
+      content: center;
+      width:100px;
+
+    }
+
+    .hostel-card a {
+      display: block;
+      border-radius: 10%;
+      background-color:whitesmoke;
+      color:#3853c8;
+      padding: 12px;
+      font-weight: bold;
+      text-decoration: none;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .hostel-card div {
+      padding: 10px;
+      font-weight: bold;
+      background-color: #f0f0f0;
+    }
+    .hostel-card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+    }
+    section {
+      margin-top: 30px;
+      padding: 0 20px;
+    }
+
+
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      padding-top: 10px;
+      border-top: 1px solid #ccc;
+      font-size: 14px;
+    }
+
+    @media screen and (max-width: 768px) {
+      img {
+        width: 100%;
+        /* or any smaller value like 90% */
+        height: auto;
+      }
+
+      .hostel-grid,
+      .facility-grid {
+        grid-template-columns: 1fr;
+      }
+
+      h1 {
+        font-size: 1.6rem;
+      }
+    }
+
+  
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    ul {
+      padding-left: 25px;
+      list-style-type: square;
+
+    }
+
+    ul li {
+      margin: 6px 0;
+      font-size: 18px;
+    }
+
+
+    nav p {
+      text-align: center;
+      margin-top: 20px;
+    }
+
+
+    a {
+      color: white;
+      text-decoration: none;
+      display: inline-block;
+      padding: 10px 16px;
+      background-color: #4a6cf7;
+      border-radius: 30%;
+      transition: background-color 0.3s ease;
+      margin: 4px 0;
+
+    }
+
+    a:hover {
+      text-decoration: underline;
+      background-color: #3853c8;
+    }
+
+
+    img {
+      margin: 10px;
+      border-radius: 5%;
+      display: inline-block;
+      text-align: center;
+    }
+
+    select {
+      padding: 5px;
+      font-size: 16px;
+      margin-top: 10px;
+    }
+
+    
+    .container {
+      display: flex;
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      max-width: 1000px;
+      width: 90%;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .intro-text {
+      flex: 1;
+      padding: 50px;
+    }
+
+    .intro-text h1 {
+      color: #004080;
+      margin-bottom: 20px;
+      font-size: 2.5em;
+    }
+
+    .intro-text p {
+      font-size: 1.1em;
+      line-height: 1.7;
+      color: #333;
+    }
+
+    .image-section {
+      flex: 1;
+      position: relative;
+    }
+
+    .image-section img {
+      width: 110%;
+      height: 100%;
+      object-fit: cover;
+      position: absolute;
+      top: -20px;
+      left: -40px;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    }
+  </style>
+  <meta charset="UTF-8">
+  <title>Charusat Girls Hostels</title>
+</head>
+
+
+<body>
+
+  <header>
+    <!-- <h2>Charusat Hostel</h2> -->
+  <img src="https://d2lk14jtvqry1q.cloudfront.net/media/large_Charotar_University_of_Science_and_Technology_CHARUSAT_Anand_fdce544903_1202e15c5f.png"
+        class="logo-img" alt="charusat logo" >
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="rules.html">Rules</a>
+      <a href="fees.html">Fees</a>
+      <a href="login.html">Login</a>
+    </div>
+  </header>
+
+<!-- 
+<nav class="taskbar">
+  <a href="#admission">📝 Admission Form</a>
+  <a href="#feedback">💬 Feedback</a>
+  <a href="#facilities">🏨 Facilities</a>ss
+  <a href="#gallery">📸 Gallery</a>
+  <a href="#rules">📃 Rules</a>
+</nav> -->
+
+  <br><br>
+  <div class="overlay">
+
+    <!-- <center> <img
+        src="https://d2lk14jtvqry1q.cloudfront.net/media/large_Charotar_University_of_Science_and_Technology_CHARUSAT_Anand_fdce544903_1202e15c5f.png"
+        class="logo-img" alt="charusat logo" height="100">
+    </center> -->
+
+  <div class="container">
+    <div class="intro-text">
+      <h1>Welcome to Charusat Girls Hostel</h1>
+      <p>
+        Charusat Girls Hostel provides a peaceful, secure, and nurturing living space for students at CHARUSAT.
+        Nestled in the heart of the campus, our hostel ensures both comfort and convenience, with well-maintained
+        facilities, supportive staff, and a warm, community-driven atmosphere. We strive to create a second home
+        where students can focus on academic success and personal growth.
+      </p>
+    </div>
+    <div class="image-section">
+      <img src="https://bht.allschoolscolleges.com/images/college_photo/31618836056.jpg" alt="Hostel View" />
+    </div>
+  </div>
+
+
+    <h3>Other facilities</h3>
+
+    <div class="facility-grid">
+      <a href="mess.html">Mess Details</a>
+      <a href="fees.html">fees Details</a>
+      <a href="rules.html">Rules and Regulations</a>
+    </div>
+
+    <hr>
+    <h3>Apply or Share Feedback</h3>
+    <div class="facility-grid">
+      <a href="form.html">Addmision form link</a>
+
+      <a href="feedback.html">feedback form link</a>
+    </div>
+
+
+    <hr>
+    <!-- <div class="highlight-box">
+      <center> <img src="https://inflibnet.ac.in/ilms_request/admin/assets/uploads/university/CHARUSAT.png"
+          alt="charusat" height="400"></center>
+    </div> -->
+
+    <h2 class="slider-title">Explore All 8 Hostels</h2>
+
+
+
+    <div class="slider-container">
+      <div class="hostel-card">
+        <img src="C:\Users\BAPS\web\.vscode\hostel1pi.jpg" alt="Hostel 1">
+        <a href="hostel1.html">Hostel 1</a>
+      </div>
+      <div class="hostel-card">
+        <img src="C:\Users\BAPS\web\.vscode\hostel1pi.jpg" alt="Hostel 2">
+        <a href="hostel2.html">Hostel 2</a>
+      </div>
+      <div class="hostel-card">
+        <img src="C:\Users\BAPS\web\.vscode\hostel1pi.jpg" alt="Hostel 3">
+        <a href="hostel3.html">Hostel 3</a>
+      </div>
+      <div class="hostel-card">
+        <img src="C:\Users\BAPS\web\hotel4.jpg" alt="Hostel 4">
+        <a href="hostel4.html">Hostel 4</a>
+      </div>
+      <div class="hostel-card">
+        <img src="C:\Users\BAPS\web\.vscode\hostel1pi.jpg" alt="Hostel 5">
+        <a href="hostel5.html">Hostel 5</a>
+      </div>
+      <div class="hostel-card">
+        <img src="C:\Users\BAPS\web\.vscode\hostel1pi.jpg" alt="Hostel 6">
+        <a href="hostel6.html">Hostel 6</a>
+      </div>
+      <div class="hostel-card">
+        <img src="C:\Users\BAPS\web\.vscode\hostel1pi.jpg" alt="Hostel 7">
+        <a href="hostel7.html">Hostel 7</a>
+      </div>
+      <div class="hostel-card">
+        <img src="C:\Users\BAPS\web\.vscode\hostel1pi.jpg" alt="Hostel 8">
+        <a href="hostel8.html">Hostel 8</a>
+      </div>
+    </div>
+
+    <section>
+
+      <h3>About CHARUSAT </h3>
+
+      <p>Charotar University of Science and Technology (CHARUSAT) is a private university in Gujarat, India, established
+        in 2009. It is known for its diverse range of programs across various disciplines and its focus on research and
+        innovation. CHARUSAT is accredited by NAAC with an A+ grade and is recognized by the UGC and AICTE</p>
+
+      <p>Here's a more detailed look at CHARUSAT:</p>
+
+
+      <center>
+        <a href="https://youtu.be/yTo5RDKFjd8?si=yn1Zrv6MWh_Alg-U" target="_blank " class="button-link">Watch Hostel
+          Life-video 1</a><br><br>
+        <a href="https://youtu.be/R8YrtcEZ6Ko?si=pkMiLOLTHifRbP5x" target="blank" class="button-link">Watch Hostel
+          Life-video 2</a>
+      </center>
+    </section>
+
+    <br><br>
+    <p style="text-align: center;">Find your home away from home at Charusat's safe, supportive girls’ hostels.</p>
+
+    <footer>
+      <p>© 2025 Charusat Hostel Project | Created by [Krisha Upadhyay]</p>
+    </footer>
+  </div>
+</body>
+
+</html>

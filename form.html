@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <style>
+    body {
+      /* background-image: url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1950&q=80'); */
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      background-color: #f0f4f8;
+      color: #1e293b;
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      justify-content: space-between;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+
+
+      /* padding-top: 120px; */
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #2f3fc8;
+      color: white;
+      padding: 20px 40px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      height: 50px;
+      padding-left: 10px;
+    }
+
+    header h2 {
+      margin: 0;
+      font-size: 24px;
+      color: white;
+      text-decoration: underline;
+    }
+
+    .logo-img {
+      height: 100%;
+      max-height: 100%;
+      width: auto;
+      margin: 0;
+      border-radius: 10%;
+      ;
+
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 8px 16px;
+      border-radius: 20px;
+      transition: background-color 0.3s;
+    }
+
+    .nav-links a:hover {
+      background-color: #ffffff;
+      color: #2f3fc8;
+    }
+
+    h1,
+    h2,
+    h3 {
+      text-align: center;
+      color: #003366;
+      margin-top: 20px;
+      margin-bottom: 10px;
+      border-bottom: 1px solid #ccc;
+      padding-bottom: 5px;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: 40px auto;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    nav p {
+      text-align: center;
+      margin-top: 20px;
+    }
+
+
+    img {
+      margin: 10px;
+      border-radius: 10px;
+      display: block;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    section {
+      margin-top: 30px;
+    }
+
+    select {
+      padding: 5px;
+      font-size: 16px;
+      margin-top: 10px;
+    }
+
+
+    @media screen and (max-width: 768px) {
+      img {
+        width: 100%;
+        /* or any smaller value like 90% */
+        height: auto;
+      }
+
+      .container {
+        margin: 20px;
+        padding: 20px;
+      }
+
+    }
+
+    label {
+      font-weight: 500;
+      display: block;
+      margin-top: 15px;
+    }
+
+    input[type="text"],
+    input[type="tel"],
+    input[type="number"],
+    input[type="date"],
+    textarea,
+    select {
+
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      margin-bottom: 10px;
+
+
+    }
+
+    textarea {
+      resize: vertical;
+    }
+
+    input[type="radio"],
+    input[type="checkbox"] {
+      margin-right: 8px;
+    }
+
+    .radio-group label,
+    .checkbox-group label {
+      display: inline-block;
+      margin-right: 15px;
+    }
+
+    .form-section {
+
+      margin-top: 30px;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    .submit-buttons {
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    .submit-buttons input[type="submit"],
+    .submit-buttons button {
+      background-color: #003366;
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+      margin: 0 10px;
+      transition: background-color 0.3s ease;
+    }
+
+    .submit-buttons input[type="submit"]:hover,
+    .submit-buttons button:hover {
+      background-color: #00509e;
+    }
+
+    /* =====================================footer============================================= */
+
+    .footer {
+      background-color: #2f3fc8;
+      color: white;
+      text-align: center;
+      padding: 0;
+      margin-top: 10px;
+      margin-bottom: 0;
+    }
+
+    .footer:a {
+      color: white;
+    }
+  </style>
+  <meta charset="UTF-8">
+  <title>Charusat Hostel Admission Form</title>
+
+</head>
+
+<body>
+  <header>
+    <!-- <h2>Charusat Hostel</h2> -->
+    <img
+      src="https://d2lk14jtvqry1q.cloudfront.net/media/large_Charotar_University_of_Science_and_Technology_CHARUSAT_Anand_fdce544903_1202e15c5f.png"
+      class="logo-img" alt="charusat logo">
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="rules.html">Rules</a>
+      <a href="fees.html">Fees</a>
+      <a href="aboutus.html">About Us</a>
+      <a href="login.html" class="auth-link">Login</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+
+      <form action="#">
+
+        <h1 style="text-align: center;">Charusat Hostel Admission Form</h1>
+        <hr>
+        <!-- <form action="#" method="post" style="max-width: 500px; margin: auto;">  -->
+        <section>
+          <p>
+          <div class="form-section">
+            <!-- -==================student info================================ -->
+            <h3>Student Information</h3>
+
+
+            <label>Full Name*:</label><br>
+            <input type="text" placeholder="First Name" required>
+            <input type="text" placeholder="Middle Name" required>
+            <input type="text" placeholder="Last Name" required><br><br>
+
+
+
+            <label for="Age">Age*:</label><br>
+            <input type="text" id="Age" name="Age" required><br><br>
+
+            <label for="studentid">Student ID*:</label><br>
+            <input type="text" id="studentid" name="studentid" required><br><br>
+
+            <label for="Registration Date">Registration Date:</label><br>
+            <input type="date" id="dob" name="dob" required><br><br>
+
+            <label for="department">Department*:</label><br>
+            <input type="text" id="department" name="department" required><br><br>
+
+            <label for="phone"> Student Phone Number*:</label><br>
+            <input type="tel" id="phone" name="phone" required><br><br>
+
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="dob">Date of Birth:</label><br>
+            <input type="date" id="dob" name="dob" required><br><br>
+            <label for="Addhar card no" name="Addhar card no" value="Addhar card no">Addhar No:</label><br>
+            <input type="Addhar card no" id="Addhar card no" name="Addhar card no" required><br><br>
+            <!-- 
+    <label>
+      <input type="checkbox" name="IS D2D Student" value="IS D2D Student">IS D2D Student <br>
+    </label><br>
+    <label for="acpc-marks">ACPC Merit Marks:</label><br>
+    <input type="number" id="acpc-marks" name="acpc_merit_marks" required><br><br>
+
+    <label for="acpc-rank">ACPC Merit Number:</label><br>
+    <input type="number" id="acpc-rank" name="acpc_merit_number" required><br><br>
+
+    <label for="admission-type">Admission Type:</label>
+    <select id="admission-type" name="admission_type" required>
+      <option value="">-- Select Admission Type --</option>
+      <option value="free">Free</option>
+      <option value="management">Management</option>
+      <option value="nri">NRI</option>
+    </select><br>
+    <br> -->
+
+
+            <label for="semester">Current Semester:</label>
+            <select id="semester" name="current_semester" required><br>
+
+              <option value="">-- Select Semester --</option>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5">5</option>
+              <option value="6">6</option>
+            </select>
+
+            <br><br>
+            <lable for="dropdown">Choose an option:</lable>
+            <select id="dropdown" name="dropdown">
+              <option value="">-----Academic year------</option>
+              <option value="2025-2026">2025-2026</option>
+              <option value="2024-2025">2024-2025</option>
+              <option value="2023-2024">2023-2024</option>
+              <option value="2022-2023">2022-2023</option>
+            </select>
+            <br><br>
+            <!-- 
+    <label type="text" name=" Nationality" value="Nationality">Nationality:</label>
+    <label>
+      <input type="radio" name="nationality" value="Indian"> Indian
+    </label>
+    <label>
+      <input type="radio" name="nationality" value="Non-Indian"> Non-Indian
+    </label>
+    <br><br>
+
+    <label type="text" name=" mother_tongue" value="mother_tongue">Mother_Tongue:</label><br>
+
+    <label>
+      <input type="radio" name="mother_tongue" value="Gujarati"> Gujarati
+    </label><br>
+
+    <label>
+      <input type="radio" name="mother_tongue" value="Hindi"> Hindi
+    </label><br>
+
+    <label>
+      <input type="radio" name="mother_tongue" value="Marathi"> Marathi
+    </label><br>
+
+    <label>
+      <input type="radio" name="mother_tongue" value="Other"> Other
+    </label>
+    <br> -->
+
+
+            <label for="blood-group">Select Blood Group:</label>
+            <select id="blood-group" name="blood_group" required>
+              <option value="">-- Select Blood Group --</option>
+              <option value="A+">A+</option>
+              <option value="A-">A-</option>
+              <option value="B+">B+</option>
+              <option value="B-">B-</option>
+              <option value="AB+">AB+</option>
+              <option value="AB-">AB-</option>
+              <option value="O+">O+</option>
+              <option value="O-">O-</option>
+            </select><br><br>
+
+            <label>
+              <input type="checkbox" name="is_handicap" value="Yes"> Is Handicapped
+            </label>
+            <br>
+            <!-- </p>
+    <form action="upload.php" method="post" enctype="multipart/form-data">
+  <label for="photo">Upload Your Photo:</label>
+  <input type="file" id="photo" name="photo" accept="image/*">
+  
+ 
+</form>
+ </p>
+    <form action="upload.php" method="post" enctype="multipart/form-data">
+  <label for="photo">Upload Your marksheet:</label>
+  <input type="file" id="photo" name="photo" accept="image/*">
+  <br><br>
+  -->
+            <label for="address">Address:</label><br>
+            <textarea id="address" name="address" rows="4" cols="40" required></textarea><br><br>
+      </form>
+
+      <br><br>
+      </section>
+    </div>
+    <hr>
+    </form>
+
+    <!-- =========================guardian info================================== -->
+    <div class="container">
+      <h2>Guardian's Information</h2>
+      <form>
+        <!-- Full Name -->
+        <label>Full Name *</label><br>
+        <input type="text" placeholder="First Name" required>
+        <input type="text" placeholder="Middle Name" required>
+        <input type="text" placeholder="Last Name" required><br><br>
+
+        <label for="relation">Relation *</label>
+        <select id="relation" name="relation" required>
+          <option value="">--Select Relation--</option>
+          <option value="father">FATHER</option>
+          <option value="mother">MOTHER</option>
+          <option value="guardian">GUARDIAN</option>
+        </select><br><br>
+
+
+        <label for="phone"> Parent Phone Number*:</label><br>
+        <input type="tel" id="phone" name="phone" required><br><br>
+
+        <label for="email">Email Address *:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="designation">Designation/ Occupation</label><br>
+        <input type="text" id="designation" placeholder="Enter Designation / Occupation"><br><br>
+
+        <br>
+
+
+        <!-- 
+
+  <label for="department">Department:</label>
+<select id="department" name="department" required>
+  <option value="">--Select Department--</option>
+  <option value="engineering">Engineering</option>
+  <option value="pharmacy">Pharmacy</option>
+  <option value="management">Management</option>
+</select>
+
+<div id="hostels">
+  <label><input type="checkbox" name="hostel" value="Hostel 1"> Hostel 1</label><br>
+  <label><input type="checkbox" name="hostel" value="Hostel 2"> Hostel 2</label><br>
+  <label><input type="checkbox" name="hostel" value="Hostel 3"> Hostel 3</label><br>
+  <label><input type="checkbox" name="hostel" value="Hostel 4"> Hostel 4</label><br>
+  <label><input type="checkbox" name="hostel" value="Hostel 5"> Hostel 5</label><br>
+  <label><input type="checkbox" name="hostel" value="Hostel 6"> Hostel 6</label><br>
+</div> -->
+
+
+        </section>
+        <div class="submit-button">
+          <input type="submit" value="Submit Application">
+          <button type="button">Cancel</button>
+        </div>
+      </form>
+    </div>
+    <center>
+      <img
+        src="https://image-static.collegedunia.com/public/college_data/images/campusimage/15955945911574404464phpqo0D7E.jpeg"
+        alt="charusat" height="350">
+    </center>
+  
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>Changa, Gujarat-388421 ,India</p>
+    <p>Email: <a style="color:white" href="mailto:hostel@charusat.edu.in">hostel@charusat.edu.in</a></p>
+    <p>Phone: +91 2697 265011</p>
+    <p>© 2025 CHARUSAT Girls Hostel. All rights reserved.</p>
+  </footer>
+  <script src="form.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>
+    Rules and Regulations of hostels1
+
+  </title>
+  <style>
+    body {
+      /* background-image: url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1950&q=80'); */
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      background-color: #f0f4f8;
+      color: #1e293b;
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      justify-content: space-between;
+
+
+      /* padding-top: 120px; */
+    }
+
+    /* ==============main================= */
+    main {
+      flex: 1;
+    }
+
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #2f3fc8;
+      color: white;
+      padding: 20px 40px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      height: 50px;
+      padding-left: 10px;
+    }
+
+    header h2 {
+      margin: 0;
+      font-size: 24px;
+      color: white;
+      text-decoration: underline;
+    }
+
+    .logo-img {
+      height: 100%;
+      max-height: 100%;
+      width: auto;
+      margin: 0;
+      border-radius: 10%;
+      ;
+
+    }
+
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 8px 16px;
+      border-radius: 20px;
+      transition: background-color 0.3s;
+    }
+
+    .nav-links a:hover {
+      background-color: #ffffff;
+      color: #2f3fc8;
+    }
+
+
+
+    h1,
+    h2,
+    h3 {
+      text-align: center;
+      color: #1c1c1c;
+      margin-top: 20px;
+      margin-bottom: 10px;
+      border-bottom: 1px solid #ccc;
+      padding-bottom: 5px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    ul {
+      padding-left: 25px;
+      list-style-type: square;
+
+    }
+
+    ul li {
+      margin: 6px 0;
+      font-size: 18px;
+    }
+
+    /* =========================footer======================== */
+
+    .footer {
+      background-color: #2f3fc8;
+      color: white;
+      text-align: center;
+      padding: 0;
+      margin-top: 10px;
+      margin-bottom: 0;
+    }
+
+    .footer:a {
+      color: white;
+    }
+
+
+
+    h2 {
+      text-align: center;
+      color: #1c1c1c;
+      border-bottom: 2px solid #ccc;
+      padding-bottom: 10px;
+      margin-bottom: 30px;
+    }
+
+    details {
+      background: white;
+      margin: 15px 0;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(56, 52, 52, 0.1);
+      cursor: pointer;
+      width: 500px;
+      height:auto;
+      display: inline-block;
+    }
+
+
+    details:hover {
+      transform: translateY(-4px);
+      color: black;
+      background-color: white;
+      font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    }
+
+    .rules-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+      gap: 50px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .rules-grid details {
+      border: none;
+      border-radius: 12px;
+      padding: 20px 20px 20px 24px;
+      background: #ffffff;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      max-height: 80px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    /*========== Right border highlight========= */
+    .rules-grid details::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 6px;
+      height: 100%;
+      background: linear-gradient(to bottom, #3b82f6, #6366f1);
+      /* blue to indigo */
+      border-radius: 0 12px 12px 0;
+      transition: height 0.3s ease;
+    }
+
+
+    .rules-grid details:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    .rules-grid details[open] {
+      /* max-height: 1000px; */
+      background-color: #f8fafc;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .rules-grid details[open] {
+      max-height: 900px;
+      /* enough height for expanded content */
+      overflow: visible;
+    }
+
+
+    summary {
+      font-weight: bold;
+      font-size: 18px;
+      color: #2f3fc8;
+
+    }
+
+
+    section {
+      margin-top: 30px;
+    }
+
+    select {
+      padding: 5px;
+      font-size: 16px;
+      margin-top: 10px;
+      font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    }
+
+    @media screen and (max-width: 768px) {
+      img {
+        width: 100%;
+        /* or any smaller value like 90% */
+        height: auto;
+      }
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <header>
+    <!-- <h2>Charusat Hostel</h2> -->
+    <img
+      src="https://d2lk14jtvqry1q.cloudfront.net/media/large_Charotar_University_of_Science_and_Technology_CHARUSAT_Anand_fdce544903_1202e15c5f.png"
+      class="logo-img" alt="charusat logo">
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="rules.html">Rules</a>
+      <a href="fees.html">Fees</a>
+      <a href="aboutus.html">About Us</a>
+      <a href="login.html" class="auth-link">Login</a>
+    </div>
+  </header>
+
+  <main>
+
+    <hr>
+
+    <center>
+      <h1 style="color: #2f3fc8"> __Rules and Regulations__</h1>
+    </center>
+
+    <br>
+
+    <div class="rules-grid">
+      <details>
+        <summary>
+          <h3>1. General Discipline</h3>
+        </summary>
+
+        <ul>
+          <li>Students must maintain discipline and follow instructions from the hostel authorities.</li>
+          <li>Students must maintain discipline and follow instructions from the hostel authorities.</li>
+          <li>Any form of violence, misconduct, or ragging is strictly prohibited.</li>
+          <li>Use of alcohol, tobacco, or drugs is strictly banned.</li>
+        </ul>
+
+      </details>
+
+
+      <details>
+        <summary>
+          <h3>2. Entry & Exit Timings</h3>
+        </summary>
+
+        <ul>
+          <li>Entry into the hostel is allowed only until the designated time (e.g., 9:00 PM).</li>
+          <li>Late entries require written permission from the warden or head authority.</li>
+          <li>Students must sign in/out in the movement register when leaving or entering the hostel.</li>
+        </ul>
+      </details>
+
+      <details>
+        <summary>
+          <h3>3. Visitors</h3>
+        </summary>
+
+        <ul>
+          <li>Only authorized visitors (e.g., parents or guardians) are allowed during visiting hours.</li>
+          <li>Visitors must report at the reception and sign the visitor register.</li>
+          <li>No outsider is allowed to stay overnight in the hostel.</li>
+
+        </ul>
+      </details>
+      <details>
+        <summary>
+          <h3>4. Room and Property Maintenance</h3>
+        </summary>
+
+        <ul>
+          <li>Rooms must be kept clean and tidy at all times.</li>
+          <li>Furniture and electrical items should not be moved or misused.</li>
+          <li>Any damage to hostel property must be reported and paid for by the student.</li>
+        </ul>
+      </details>
+
+      <details>
+        <summary>
+          <h3>5. Noise and Disturbance</h3>
+        </summary>
+        <ul>
+          <li>Maintain silence during study hours and after 10 PM.</li>
+          <li>Playing loud music or causing disturbance to others is not allowed.</li>
+
+        </ul>
+      </details>
+
+
+      <details>
+        <summary>
+          <h3>6. Electric and Cooking Appliances</h3>
+        </summary>
+        <ul>
+          <li>Use of personal electrical appliances (heaters, kettles, etc.) is usually prohibited.</li>
+          <li>Cooking inside rooms is strictly not allowed unless specifically permitted.</li>
+        </ul>
+      </details>
+
+      <details>
+        <summary>
+          <h3>
+            7. Mess and Food
+          </h3>
+        </summary>
+
+        <ul>
+          <li>Students must follow mess timings and behave courteously in the dining hall.
+
+          </li>
+          <li>Wasting food is discouraged</li>
+          <li>Outside food may be restricted in hostel rooms</li>
+        </ul>
+      </details>
+
+      <details>
+        <summary>
+          <h3>8. Security and Safety</h3>
+        </summary>
+        <ul>
+          <li>Students must carry their ID cards at all times.</li>
+          <li>Hostel gates will be locked at night and opened at designated times.</li>
+          <li>Fire safety and emergency drills must be taken seriously.</li>
+        </ul>
+      </details>
+      <details>
+        <summary>
+          <h3>9. Leave and Vacation</h3>
+        </summary>
+        <ul>
+          <li>Leave for weekends or vacations must be approved by the warden.</li>
+          <li>Students must inform in advance and provide guardian contact details when going home.</li>
+
+        </ul>
+      </details>
+      <details>
+        <summary>
+          <h3>10. Prohibited Activities</h3>
+        </summary>
+        <ul>
+          <li>No political, religious, or unauthorized group meetings</li>
+
+          <li>Use of unfair means in exams or misbehavior will result in disciplinary action</li>
+          <li>Pets are not allowed inside the hostel.</li>
+        </ul>
+      </details>
+
+    </div>
+
+    </div>
+  </main>
+  <footer class="footer">
+    <p>Changa, Gujarat-388421 ,India</p>
+    <p>Email: <a style="color:white" href="mailto:hostel@charusat.edu.in">hostel@charusat.edu.in</a></p>
+    <p>Phone: +91 2697 265011</p>
+    <p>© 2025 CHARUSAT Girls Hostel. All rights reserved.</p>
+  </footer>
+  <script src="rules.js"></script>
+
+
+
+</body>
+
+
+
+
+
+
+</html>

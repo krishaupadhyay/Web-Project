@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        /* #box{
+
+            height:100px;
+            width:100px;
+            background-color: antiquewhite;
+            color:brown;
+
+        }
+
+        .content{
+
+            color:white;
+
+        }
+
+
+        .newclass{
+
+            background-color: blueviolet;
+        } */
+
+
+
+        #toggle{
+
+
+
+        }
+    </style>
+</head>
+
+<body>
+<!-- 
+    <div id="box">
+        hii!
+    </div> -->
+<button id="toggle">toggle</button>
+    <!-- <p class="content">
+        hi i am krisha 
+    </p> -->
+    <script>
+    //     let div = document.querySelector("div");
+    //     console.log(div);
+    //     let id = div.getAttribute("id");
+    //     div.style.color="blue";
+    //     div.innerText="krisha";
+    //     let newbtn =document.createElement("button");
+    //     newbtn.innerText="click me!";
+    //     newbtn.style.backgroundColor="white";
+    //     console.log(newbtn);
+    // div.prepend(newbtn);
+
+
+    // let para=document.querySelector("p");
+    // para.classList.add("newclass");
+    // para.setAttribute("class","newclass");
+    // let
+// let btn1=document.querySelector("#btn1");
+// // btn1.onclick=() =>{
+// //     console.log("hello kri!");
+// // // }
+
+// btn1.addEventListener("click", ()=>{console.log('button clicked');});
+// btn1.addEventListener("click", ()=>{console.log('button  not clicked');});
+
+
+// t=========================toggle button================================
+
+
+let mode=document.querySelector("#toggle");
+let currmode="light";
+mode.addEventListener("click",()=>{
+ if(currmode=="light"){
+currmode="dark";
+
+document.querySelector("body").style.backgroundColor="black";
+ }
+ else{
+currmode="light";
+document.querySelector("body").style.backgroundColor="white";
+ }
+});
+    </script>
+</body>
+
+</html>

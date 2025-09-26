@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Styled Text Links</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f9faff;
+      margin: 0;
+      padding: 0;
+    }
+
+    .styled-links {
+      text-align: center;
+      padding: 50px 20px;
+      background-color: #fffefc;
+    }
+
+    .styled-links h2 {
+      font-size: 2em;
+      color: #2f3fc8;
+      margin-bottom: 20px;
+    }
+
+    .fancy-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 40px;
+    }
+
+    .fancy-links a {
+      font-size: 1.1rem;
+      color: #2f3fc8;
+      position: relative;
+      text-decoration: none;
+      padding-bottom: 4px;
+      transition: color 0.3s ease;
+    }
+
+    .fancy-links a::after {
+      content: "";
+      position: absolute;
+      width: 100%;
+      height: 2px;
+      background: #2f3fc8;
+      left: 0;
+      bottom: 0;
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform 0.3s ease;
+    }
+
+    .fancy-links a:hover {
+      color: #1a268a;
+    }
+
+    .fancy-links a:hover::after {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+  </style>
+</head>
+<body>
+
+  <section class="styled-links">
+    <h2>Explore More</h2>
+    <div class="fancy-links">
+      <a href="#">📄 Admission</a>
+      <a href="#">🏠 About Us</a>
+      <a href="#">🔍 Know More</a>
+      <a href="#">🍽️ Mess Info</a>
+    </div>
+  </section>
+
+</body>
+</html>
